@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+}
+
+/* navigation-bar */
+
+.navigation-bar {
+  position: fixed;    /* ✅ 关键：固定定位 */
+  top: 0;             /* 固定在页面最上方 */
+  left: 0;
+  width: 100%;        /* 占满整个宽度 */
+  height: 60px;       /* 可以自己设高度 */
+  background-color: white; /* 设置背景色，避免内容透过 */
+  display: flex;
+  justify-content: space-between; /* 左右布局 */
+  align-items: center;            /* 垂直居中 */
+  padding: 0 40px;                /* 左右内边距 */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* 阴影更自然 */
+  z-index: 1000;      /* ✅ 保证在所有内容之上 */
+}
+
+.left-navigation-bar {
+  font-weight: bold;
+}
+
+.right-navigation-bar {
+  color: gray;
+}
+
+
+.Hero-section {
+  height: 100vh;
+  width: 100%;
+  background-image: url('/Hero-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.section-main-title {
+  padding-top: 400px;  /* 让它往下 */
+  padding-left: 60px;  /* 让它往右 */
+  max-width: 814px;    /* 替代 width */
+}
+
+.section-main-main-title {
+font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 75px;
+line-height: 95%;
+letter-spacing: -5%;
+vertical-align: middle;
+
+background: radial-gradient(50% 300.83% at 50% 50%, #FFFFFF 38.14%, #FFD4B7 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+
+
+}
+
+.section-main-sub-title {
+font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 24px;
+line-height: 110.00000000000001%;
+letter-spacing: -5%;
+vertical-align: middle;
+background: radial-gradient(50% 300.83% at 50% 50%, #FFFFFF 38.14%, #FFD4B7 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+padding-top: 1px;  /* 让它往下 */
+
+}
+
+.section-side-title {
+font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 24px;
+line-height: 110.00000000000001%;
+letter-spacing: -5%;
+vertical-align: middle;
+background: linear-gradient(0deg, #FFFFFF, #FFD4B7);
+-webkit-background-clip: text;
+color: transparent;
+padding-left: 1600px;
+
+}
+
+.Section1-section {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  background-size: cover;
+  display: flex;
+  flex-direction: column; /* 垂直排列 */
+  align-items: center;            /* 垂直居中 */
+  background-image: url(/Section1-Product.png);
+  background-position-y: 238px;
+  background-clip: border-box;
+}
+
+.Section1-section-title {
+ max-width: 800;
+ text-align: center;
+ padding-top: 200;
+}
+
+.Section1-section-main-title {
+  font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 95%;
+letter-spacing: -5%;
+text-align: center;
+color: #FFFFFF;
+;
+
+}
+
+.Section1-section-main-title .highlight {
+font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 95%;
+letter-spacing: -5%;
+text-align: center;
+color:#FF5500;
+;
+
+}
+
+.Section1-section-sub-title {
+  font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 95%;
+letter-spacing: -5%;
+text-align: center;
+color: #FFFFFF99;
+;
+}
+
+.Section1-section-3rd-title {
+  font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+line-height: 1%;
+letter-spacing: -5%;
+text-align: center;
+color: #FFFFFF99;
+}
+
+/* 整个 Section 布局 */
+.Section2-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 160px 8%;           /* 顶部留白，左右留白 */
+  background-color: #fff;       /* 你截图是白色背景 */
+  gap: 60px;                    /* 左右列的间距 */
+}
+
+/* 📍 左边文本列 */
+.Section2-section-title {
+  flex: 0 0 420px;             /* 左列宽度固定，使右边图片更大 */
+}
+
+/* H1 标题 */
+.Section2-section-main-title {
+  font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 95%;
+letter-spacing: -5%;
+
+  color: #000;
+}
+
+/* 副标题 */
+.Section2-section-sub-title {
+  font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+line-height: 110.00000000000001%;
+letter-spacing: -5%;
+color: #767676;
+;
+
+}
+
+/* 小字 */
+.Section2-section-color {
+  font-family: Geist;
+  font-size: 16px;
+  font-weight: 300;
+  color: #999;
+}
+
+/* 右侧图片外层容器：在上一条我给你的基础上稍微再调一下 */
+.h1-image-wrap {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;   /* 顶部对齐，类似 top:93 那种感觉 */
+  padding-top: 500;
+  padding-left: 500;
+}
+
+/* 图片本身 */
+.section2-product-image {
+  width: 100%;               /* 在自己这一列里占满 */
+  max-width: 2000px;          /* 👉 用 Figma 的 width 做最大宽度 */
+  height: auto;              /* 等比缩放，不写死 1522 */
+  display: block;
+  object-fit: contain;
+  transform: translateY(-20px);  /* 可选：微微往上挪，模拟 top:93 效果 */
+}
+

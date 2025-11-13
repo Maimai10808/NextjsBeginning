@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+/* app/globals.css */
+
+body {
+  margin: 0;
+}
+
+/* navigation-bar */
+
+.navigation-bar {
+  position: fixed;    /* ✅ 关键：固定定位 */
+  top: 0;             /* 固定在页面最上方 */
+  left: 0;
+  width: 100%;        /* 占满整个宽度 */
+  height: 60px;       /* 可以自己设高度 */
+  background-color: white; /* 设置背景色，避免内容透过 */
+  display: flex;
+  justify-content: space-between; /* 左右布局 */
+  align-items: center;            /* 垂直居中 */
+  padding: 0 40px;                /* 左右内边距 */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* 阴影更自然 */
+  z-index: 1000;      /* ✅ 保证在所有内容之上 */
+}
+
+.left-navigation-bar {
+  font-weight: bold;
+}
+
+.right-navigation-bar {
+  color: gray;
+}
+
+/* Hero.js */
+
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-image: url('/Hero-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative; /* 作为定位参考 */
+  height: 100vh;
+}
+
+/* 内容容器 */
+.hero-main-content {
+  max-width: 600px;
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+  color: white;
+}
+
+/* 大标题 */
+.hero-main-content-title {
+  font-family: "Geist", Regular; /* 自定义字体 */
+  font-size: 75px;            /* 字号 */
+  font-weight: 400;           /* 字重（粗体） */
+  color: #FFFFFF;
+  margin-bottom: 20px;        /* 底部间距 */
+  line-height: 95%;
+  letter-spacing: -5%;
+  vertical-align: middle;
+  width: 814;
+  height: 213;
+  top: 429px;
+  left: 33px;
+  opacity: 1;
+
+}
+
+/* 副标题 */
+.hero-main-content-subtitle {
+  width: 808;
+  height: 45;
+  top: 654px;
+  left: 39px;
+  opacity: 1;
+  color: #FFFFFF;
+  font-family: Geist;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 24px;
+  line-height: 110.00000000000001%;
+  letter-spacing: -5%;
+  vertical-align: middle;
+
+}
+
+.hero-side-content {
+   max-width: 310;
+   position: absolute;
+   bottom: 10%;
+   left: 80%;
+   color: white;
+}
+
+/* Section1.js */
+
+.section1 {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  background-size: cover;
+  display: flex;
+  flex-direction: column; /* 垂直排列 */
+  align-items: center;            /* 垂直居中 */
+  background-image: url(/Section1-Product.png);
+  background-position-y: 238px;
+  background-clip: border-box;
+}
+
+.section1-title-content {
+  width: 600;
+  height: 164;
+  opacity: 1;
+  top: 200px;
+  left: 420px;
+  gap: 20px;
+  color: #FFFFFF;
+  margin-top: 250;
+}
+
+.section1-title {
+  font-family: Geist;
+  font-weight: 400;
+ font-style: Regular;
+ font-size: 48px;
+line-height: 95%;
+ letter-spacing: -5%;
+text-align: center;
+}
+
+.section1-subtitle {
+  width: 600;
+height: 68;
+opacity: 1;
+font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 95%;
+letter-spacing: -5%;
+text-align: center;
+color: rgba(255, 255, 255, 0.6);
+margin-top: 12px;
+}
+
+.section1-comment {
+  font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+line-height: 110.00000000000001%;
+letter-spacing: -5%;
+text-align: center;
+color: rgba(255, 255, 255, 0.6);
+margin-top: 20px;
+
+}
+
+
+/* Section2.js */
+
+.section2 {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+  background-size: cover;
+}
+
+.section2-title-content {
+  width: 300;
+height: 282;
+opacity: 1;
+margin-top: 210px;
+margin-left: 120px;
+display: flex;
+  flex-direction: column; /* 垂直排列 */
+}
+
+.section2-title {
+font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 95%;
+letter-spacing: -5%;
+width: 284;
+height: 102;
+opacity: 1;
+
+color: rgba(0, 0, 0, 1);
+
+}
+
+.section2-subtitle {
+width: 300;
+height: 108;
+opacity: 1;
+
+font-family: Geist;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+line-height: 110.00000000000001%;
+letter-spacing: -5%;
+
+color: rgba(118, 118, 118, 1);
+
+
+}
+
+.section2-colorbox {
+  width: 60;
+height: 24;
+opacity: 1;
+gap: 12px;
+
+}
+
+.section3 {
+height: 1246px;
+  width: 100%;
+  background-color: black;
+  background-size: cover;
+  background-position-y: 238px;
+  background-clip: border-box;
+}
+
+
+.section4 {
+height: 2850px;
+  width: 100%;
+  background-color: black;
+  background-size: cover;
+  background-position-y: 238px;
+  background-clip: border-box;
+}
+
+.section5 {
+height: 3282px;
+  width: 100%;
+  background-color: black;
+  background-size: cover;
+  background-position-y: 238px;
+  background-clip: border-box;
+}
+
